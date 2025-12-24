@@ -1,0 +1,125 @@
+<div class="container py-5">
+   <div
+    class="d-flex justify-content-between align-items-center mb-5"
+    data-aos="fade-up"
+  >
+    <div class="header-section">
+      <h2>Our Products</h2>
+      <p>
+        Explore our latest creative works –
+        <strong>Design that Inspires</strong>
+      </p>
+    </div>
+    <a
+      href="services.html"
+      class="btn-send d-md-block d-none"
+      data-aos="zoom-in"
+      data-aos-delay="200"
+    >
+      <span class="btn-content">
+        <span class="btn-icon"><i class="fa-solid fa-arrow-right"></i></span>
+        <span class="btn-text" data-text="View All">View All</span>
+      </span>
+    </a>
+  </div>
+ 
+<div class="swiper Swiper-products">
+  <div class="swiper-wrapper">
+    <!-- Slide 1 -->
+    <div class="swiper-slide">
+      <a href="service-details.html">
+ <img
+        src="./assets/images/slider/Interior design.webp"
+        alt="Healthy Eating for Diabetes"
+      />
+      <div class="text-box">
+        <h2>Product Name</h2>
+      </div>
+      </a>
+     
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="swiper-slide">
+      <img src="./assets/images/slider/slider2.jpg" alt="Sugar Control Tips" />
+      <div class="text-box">
+        <h2>Product Name</h2>
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="swiper-slide">
+      <img src="./assets/images/slider/slider3.jpeg" alt="Healthy Lifestyle" />
+      <div class="text-box">
+        <h2>Product Name</h2>
+      </div>
+    </div>
+    <!-- Slide 3 -->
+    <div class="swiper-slide">
+      <img src="./assets/images/slider/slider4.jpg" alt="Healthy Lifestyle" />
+      <div class="text-box">
+        <h2>Product Name</h2>
+      </div>
+    </div>
+    <!-- Slide 3 -->
+    <div class="swiper-slide">
+      <img src="./assets/images/slider/slider5.jpg" alt="Healthy Lifestyle" />
+      <div class="text-box">
+        <h2>Product Name</h2>
+      </div>
+    </div>
+    <div class="swiper-slide">
+      <img src="./assets/images/slider/slider3.jpg" alt="Healthy Lifestyle" />
+      <div class="text-box">
+        <h2>Product Name</h2>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="swiper-pagination"></div>
+
+</div>
+  
+</div>
+
+<script>
+    window.productsSwiper = new Swiper(".Swiper-products", {
+      loop: true,
+      breakpoints: {
+        0: {
+          slidesPerView: 1,
+        },
+
+        576: {
+          slidesPerView: 2,
+        },
+
+        992: {
+          slidesPerView: 4,
+        },
+
+        1400: {
+          slidesPerView: 4,
+        },
+      },
+      autoplay: { delay: 3000 },
+      speed: 1500,
+      effect: "slide",
+      spaceBetween: 30,
+      pagination: { el: ".swiper-pagination", clickable: true },
+      on: {
+        slideChangeTransitionStart: () => {
+          document
+            .querySelectorAll(".text-box")
+            .forEach((el) => el.classList.remove("active"));
+        },
+        slideChangeTransitionEnd: () => {
+          const activeSlide = document.querySelector(
+            ".swiper-slide-active .text-box"
+          );
+          if (activeSlide) activeSlide.classList.add("active");
+        },
+      },
+    });
+</script>

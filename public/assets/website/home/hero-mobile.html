@@ -1,0 +1,59 @@
+<div class="swiper mySwiper-mobile">
+    <div class="swiper-wrapper">
+      <!-- Slide 1 -->
+      <div class="swiper-slide">
+        <img
+          src="./assets/images/slider/Interior design.webp"
+          alt="Healthy Eating for Diabetes"
+        />
+        <div class="text-box">
+          <h2>Interior Design Excellence</h2>
+        </div>
+      </div>
+  
+      <!-- Slide 2 -->
+      <div class="swiper-slide">
+        <img src="./assets/images/slider/slider2.jpg" alt="Sugar Control Tips" />
+        <div class="text-box">
+          <h2>Creative Design Consulting</h2>
+        </div>
+      </div>
+  
+      <!-- Slide 3 -->
+      <div class="swiper-slide">
+        <img src="./assets/images/slider/slider3.jpeg" alt="Healthy Lifestyle" />
+        <div class="text-box">
+          <h2>Modern Living Spaces</h2>
+        </div>
+      </div>
+      <!-- Slide 3 -->
+      <div class="swiper-slide">
+        <img src="./assets/images/slider/slider4.jpg" alt="Healthy Lifestyle" />
+        <div class="text-box">
+          <h2>Transform Your Home</h2>
+        </div>
+      </div>
+      <!-- Slide 3 -->
+      <div class="swiper-slide">
+        <img src="./assets/images/slider/slider5.jpg" alt="Healthy Lifestyle" />
+        <div class="text-box">
+          <h2>Smart Interior Solutions</h2>
+        </div>
+      </div>
+    </div>
+  
+
+    <div class="swiper-pagination"></div>
+  
+  </div>
+  <script>
+    const swiper = new Swiper(".mySwiper-mobile", {
+      loop: true,
+      slidesPerView: 1,
+      autoplay: { delay: 3000 },
+      navigation: false,
+      speed: 1500,
+      effect: "slide",
+      pagination: { el: ".swiper-pagination", clickable: true },
+    });
+  </script>
